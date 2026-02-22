@@ -14,8 +14,6 @@
 
 ---
 
-**Team:** Harrison Barrett, Damon Bun, Aidan Garske, Jose Garcia, Harjosh Gosal
-
 ## Project Summary
 
 **ComConnect** is a web-based platform for connecting local service seekers and providers through verified accounts, secure communication, and location-based matching. The application focuses on safety, transparency, and efficiency—addressing limitations in platforms like Craigslist or Facebook Marketplace.
